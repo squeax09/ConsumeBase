@@ -6,7 +6,7 @@
 	"prefix": "consumebase",
 	"badge_colour": "dab772",
 	"dependencies": [
-		"Steamodded (>=1.0.0~ALPHA-1404b)",
+		"Steamodded (>=26.1002.0)",
 		"malverk (>=1.1.5)"
 	],
 	"main_file": "ConsumeBase.lua",
