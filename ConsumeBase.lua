@@ -137,12 +137,6 @@ AltTexture{
 --[[
 
     This TexturePack element is what you see in the Textures button in the menu (assuming you have Malverk installed, anyway -- this IS a Malverk Texture Pack!)
-    Some of the elements are rather bare-bones here -- the lack of a localization file is one thing.
-    
-    To be precise, this mod (currently) goes under the assumption you are mostly just replacing the Art skin assets and not in any way altering the
-    localization and in-game names of objects.
-
-    ... in my defense, I threw this together in a few hours. Let me know if you'd like to see some more proper tinkering with this.
 
 ]]
 TexturePack{
@@ -150,21 +144,23 @@ TexturePack{
     textures = {
         --[[
 
-            Note how I added all three AltTexture element keys from below here.
-            The "keys" (effectively the IDs by object) are how I identified them in the first place, but when I call on them here,
-            I have to add a special mod prefix [consumebase_] to help with identifying said elements.
-            It's not much of a worry in regards to editing it if you don't intend on releasing your pack yourself, but if you do, you'll need to change:
+            Eremel is intending to update Malverk to automatically prefix at some point, so I will update this as needed when that happens, but for now, an aside on prefixes:
 
-            "prefix": "consumebase",
-            in the ConsumeBase.json file
+                Note how I added all three AltTexture element keys from below here.
+                The keys are how I identified them in the first place, but when I call on them here,
+                I have to add a special mod prefix ["consumebase_"] to help with identifying said elements.
+                It's not much of a worry in regards to editing it if you don't intend on releasing your pack yourself, but if you do, you'll need to change:
 
-            and then change these keys as need be
-            for example, if this modprefix was "blue", and considering the current AltTexture keys, the below would be
-            'blue_tarot',
-            'blue_planet',
-            'blue_spectral',
+                "prefix": "consumebase",
+                in the ConsumeBase.json file
 
-            ... for the sake of your pack, I'd probably keep the prefix long, tho, as you likely won't use it much.
+                and then change these keys as need be
+                for example, if this modprefix was "blue", and considering the current AltTexture keys, the below would be
+                'blue_tarot',
+                'blue_planet',
+                'blue_spectral',
+
+                ... for the sake of your pack, I'd probably keep the prefix long so there aren't any other conflicts modwise.
 
             One final note:
             You are entirely free to copy this TexturePack element around and split things up such that there are 3 separate packs for Tarots, Spectrals, and Planets;
