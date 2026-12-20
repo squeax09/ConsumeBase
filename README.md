@@ -46,7 +46,7 @@ There are notes about some of the .json file implications here, and I highly sug
 The first mentioned file is what actually contains definitions for the AltTexture objects and TexturePacks they go into, while the localization file covers the descriptive factors.
 
 ### That's about it tbh
-I did try to make this as accessible as I could, but by all means, let me know if you have any questions! I'll do my best to answer whatever, and I usually answer best in [this mod's page in the official Balatro discord](www.example.com).
+I did try to make this as accessible as I could, but by all means, let me know if you have any questions! I'll do my best to answer whatever, and I usually answer best in [this mod's page in the official Balatro discord](https://discord.com/channels/1116389027176787968/1584060363903729765).
 
 
 :>
