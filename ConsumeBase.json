@@ -4,7 +4,7 @@
 	"author": ["squeax09"],
 	"description": "A simple template mod to copy and make vanilla Consumable skins (through Eremel_'s Malverk mod), geared towards artists with various comments and explanation inside. [Check ConsumeBase.lua first for more!]",
 	"prefix": "consumebase",
-	"badge_colour": "fc8048",
+	"badge_colour": "dab772",
 	"dependencies": [
 		"Steamodded (>=1.0.0~ALPHA-1404b)",
 		"malverk (>=1.1.5)"
