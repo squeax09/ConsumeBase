@@ -138,6 +138,8 @@ AltTexture{
 
     This TexturePack element is what you see in the Textures button in the menu (assuming you have Malverk installed, anyway -- this IS a Malverk Texture Pack!)
 
+    If you're curious how to change the description OF said pack, you'll need to step to .../localization/default.lua for that.
+
 ]]
 TexturePack{
     key = 'consume_base',
@@ -169,37 +171,9 @@ TexturePack{
         
         ]]
 
+        -- consumebase_ [prefix] tarot [AltTexture key]
         'consumebase_tarot',
         'consumebase_planet',
         'consumebase_spectral'
     },
-
-    -- This defines the text of your texture pack when viewing/selecting it in the Texture menu (which is through Options in this case)
-    loc_txt = {
-        name = "My New Texture Pack",
-        text = {
-
-            --[[
-            
-                docs.smods.dev has information on text formatting, but I did give some examples below.
-                ('Attention' color wise is the yellow text, btw.)
-
-                Additionally, you can wrap text {C:123456}like this{} to give that text a hex code value for colors.
-
-                Line breaks are by commas, and make sure to complete your strings properly...
-                (ie do
-
-                    "this"
-                    not
-                    "this
-
-                    and such
-                )
-            
-            ]]
-
-            "{C:tarot}Tarot{}, {C:planet}Planet{}, and {C:spectral}Spectral{}...",
-            "Much to {C:attention}consider{}. Be sure to adjust this."
-        }
-    }
 }
